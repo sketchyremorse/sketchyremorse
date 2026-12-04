@@ -32,6 +32,10 @@
     </details>
   <br>
   <br>
+  <details>
+    <summary>I wanna see if ppl actually read these..</summary>
+    hi. hello. I'm tevu , and I am also @nerruske , @bread-ish , @c4kelly-x , @blondehazard , @5unkn16ht-z.... and more hehe
+  </details>
   <img alt="Untitled91_20261019224727" src="https://github.com/user-attachments/assets/96919efd-4db3-43fa-b959-644b55de94cb" />
   <br>
   <br>
