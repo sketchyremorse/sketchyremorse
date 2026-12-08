@@ -68,6 +68,18 @@
           $\color{#FFD39D}{\texttt{ᥫ᭡.ִֶָ𓂃}}$
               <a href="https://github.com/Ponytowns-Rewards">@Ponytowns-Rewards</a>
                 $\color{#FFD39D}{\texttt{⋆˚꩜｡}}$
+          <br>
+          $\color{#C4508D}{\texttt{ᥫ᭡.ִֶָ𓂃}}$
+              <a href="https://github.com/pt-fandom">@pt-fandom</a>
+                $\color{#C4508D}{\texttt{⋆˚꩜｡}}$
+                <br>
+          $\color{#FFD39D}{\texttt{﹌﹌﹌﹌﹌﹌﹌ }}
+          <br>
+          $\color{#C4508D}{\texttt{˚.⋆꒰১ other awards ໒꒱⋆.˚}}$
+          <br>
+          $\color{#FFD39D}{\texttt{ᥫ᭡.ִֶָ𓂃}}$
+              <a href="https://github.com/piddlesjet">@piddlesjet</a>
+                $\color{#FFD39D}{\texttt{⋆˚꩜｡}}$
           </td>
         <td>
           <img alt="Untitled92_20261020184541" src="https://github.com/user-attachments/assets/851879ff-d256-4675-bfa0-c45824830098" />
