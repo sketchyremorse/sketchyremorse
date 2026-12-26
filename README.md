@@ -12,13 +12,7 @@
   <table>
   <tr>
   <td>
-  this'll be updated more...later.
-  <br>
-  document 1 ( <a href="https://exposingvacillator.straw.page">strawpage</a> and <a href="https://docs.google.com/document/d/10jhJiTp2vIvh4Ph819kZMAHIernZ-aqu8EvdKli562o/edit?usp=drivesdk">document</a> ) <br>
-  "who was she?" valorie.<br>
-  "who is she?" socks.<br>
-  previous main github: <a href="https://github.com/vaciIIator">@vaciIIator</a><br>
-  current main: <a href="https://github.com/bornwithoutbones"> @bornwithoutbones </a>
+  wkwk soon banner banner 😚
   </td>
   </tr>
   </table>
