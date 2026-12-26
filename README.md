@@ -190,7 +190,7 @@
                 $\color{#FFD39D}{\texttt{୭ ˚. ᵎᵎ}}$
       <br><br>
     $\color{#C4508D}{\texttt{‧₊˚ ⋅ જ⁀➴๋࣭ ⭑๋࣭ }}$
-              <a href="https://github.com/vaciIIator"> VALORIE <sub>@vaciIIator</sub></a>
+              <a href="https://github.com/startledspindles"> Iveyy <sub>@startledspindles</sub></a>
                 $\color{#C4508D}{\texttt{୭ ˚. ᵎᵎ}}$
       <br><br>
    $\color{#FFD39D}{\texttt{‧₊˚ ⋅ જ⁀➴๋࣭ ⭑๋࣭ }}$
