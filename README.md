@@ -43,7 +43,7 @@
               <a href="https://github.com/pt-fandom">@pt-fandom</a>
                 $\color{#C4508D}{\texttt{⋆˚꩜｡}}$
                 <br>
-          $\color{#FFD39D}{\texttt{﹌﹌﹌﹌﹌﹌﹌ }}
+          $\color{#FFD39D}{\texttt{﹌﹌﹌﹌﹌﹌﹌ }}$
           <br>
           $\color{#C4508D}{\texttt{˚.⋆꒰১ other awards ໒꒱⋆.˚}}$
           <br>
