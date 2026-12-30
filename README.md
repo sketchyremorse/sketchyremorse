@@ -13,7 +13,7 @@
 <table align="center">
 <tr>
 <td align="center" style="border: 2px solid #a9d6ff; padding: 5px;">
-updates: finished repository!0!0!0!0!! next stop? GitHub description+pfp wowowo
+message: (12:36pm) I don't know most of these people brah , why you leaev me with these nobodies brah <a href="https://github.com/sweetdeathstar"> @sweetdeathstar </a>
 </td>
 </tr>
 </table>
