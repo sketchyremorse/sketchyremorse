@@ -69,9 +69,40 @@ $\color{#B98782}{\texttt{I'm a cassandra cain non-sharing yume,}}$<br>$\color{#B
 <br>
 addle
 <br>
-<a href="https://github.com/bannysuperman 
-<a href="https://github.com/batmanzz-Aerisz 
-<a href="https://github.com/
+<a href="https://github.com/bannysuperman"> @bannysuperman </a>
+<br>
+<a href="https://github.com/batmanzz-Aerisz"> @batmanzz-Aerisz" </a>
+<br>
+<a href="https://github.com/Ilikegeodes"> @Ilikegeodes </a>
+<br>
+<a href="https://github.com/hood-net"> @hood-net </a>
+<br>
+<a href="https://github.com/sweetdeathstar"> @sweetdeathstar </a>
+<br>
+<a href="https://github.com/bludhavenn"> @bludhavenn </a>
+<br>
+<a href="https://github.com/lilsweeterlilbitter"> @lilsweeterlilbitter
+</a>
+<a href="https://github.com/ST4RRY-N1GHT"> @ST4RRY-N1GHT </a>
+br>
+<a href="https://github.com/hamfoolish"> @hamfoolish </a>
+<br>
+<a href="https://github.com/orthowo"> @orthowo </a>
+<br>
+Reva
+<br>
+<a href="https://github.com/nightlessworld"> @nightlessworld </a>
+<br>
+<a href="https://github.com/GhostBuzter"> @GhostBuzter </a>
+<br>
+Mhey
+<br>
+Rosa(ava/avm player)
+<br>
+Joe
+<a href="https://github.com/M3gitsune"> @M3gitsune </a>
+<br>
+<a href="https://github.com/DontDoEvil"> @DontDoEvil </a>
 <br>
 <br>
 <br>
