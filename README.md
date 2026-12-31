@@ -13,7 +13,7 @@
 <table align="center">
 <tr>
 <td align="center" style="border: 2px solid #a9d6ff; padding: 5px;">
-message: (12:36pm) I don't know most of these people brah , why you leaev me with these nobodies brah <a href="https://github.com/sweetdeathstar"> @sweetdeathstar </a>
+message:(9:45) might start hiding and unfriending. read byi and list my friends(that I will never unfriend) 
 </td>
 </tr>
 </table>
@@ -39,7 +39,7 @@ message: (12:36pm) I don't know most of these people brah , why you leaev me wit
 <details>
 <summary>$\color{#514D6C}{\texttt{BYI}}$</summary>
 <p align="center">
-$\color{#B98782}{\texttt{I'm a cassandra cain non-sharing yume,}}$<br>$\color{#B98782}{\texttt{ also am a stephanie brown fictkin. I can be}}$<br>$\color{#B98782}{\texttt{ protective of my friends, especially those I}}$<br>$\color{#B98782}{\texttt{ love and care about most. i don't mind cuddles,}}$<br>$\color{#B98782}{\texttt{ compliments, and ships—i might approach you}}$<br>$\color{#B98782}{\texttt{ first. as much as possible— if you will interact}}$<br>$\color{#B98782}{\texttt{—don't be toxic or negative (I only treat most of y'all}}$<br>$\color{#B98782}{\texttt{ how y'all treat me), UNLESS we are already close. I}}$<br>$\color{#B98782}{\texttt{ don't hide or block anyone, feel free to block or}}$<br>$\color{#B98782}{\texttt{ do wtv you want.}}$
+$\color{#B98782}{\texttt{I'm a cassandra cain non-sharing yume,}}$<br>$\color{#B98782}{\texttt{ also am a stephanie brown fictkin. I can be}}$<br>$\color{#B98782}{\texttt{ protective of my friends, especially those I}}$<br>$\color{#B98782}{\texttt{ love and care about most. i don't mind cuddles,}}$<br>$\color{#B98782}{\texttt{ compliments, and ships—i might approach you}}$<br>$\color{#B98782}{\texttt{ first. as much as possible— if you will interact}}$<br>$\color{#B98782}{\texttt{—don't be toxic or negative (I only treat most of y'all}}$<br>$\color{#B98782}{\texttt{ how y'all treat me), UNLESS we are already close. I}}$<br>$\color{#B98782}{\texttt{ might hide or block anyone, feel free to block or}}$<br>$\color{#B98782}{\texttt{ do wtv you want. but ABSOLUTELY DOUBLES DNI, I might hide spoiler}}$ $\color{#B98782}{\texttt{cosplayers because I feel extreme anxiety when there is.}}$
 </p>
 </details>  
 </td>
@@ -60,6 +60,18 @@ $\color{#B98782}{\texttt{I'm a cassandra cain non-sharing yume,}}$<br>$\color{#B
      <a href="https://github.com/c4k3lly-x"><img src="https://img.shields.io/badge/%20carrie kelly-514D6C?style=flat&textColor=black"> </a>
      <a href="https://github.com/bread-ish"><img src="https://img.shields.io/badge/%20bread-0D0A36?style=flat&textColor=white"> </a>
 </p>
+<br>
+<br>
+<br>
+<details>
+<summary> aw my beloved friends 😼 </summary>
+<a href="https://github.com/aeszz"> @aeszz </a>
+<br>
+addle
+<br>
+<a href="https://github.com/bannysuperman 
+<a href="https://github.com/batmanzz-Aerisz 
+<a href="https://github.com/
 <br>
 <br>
 <br>
