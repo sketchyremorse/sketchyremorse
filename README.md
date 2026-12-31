@@ -63,7 +63,7 @@ $\color{#B98782}{\texttt{I'm a cassandra cain non-sharing yume,}}$<br>$\color{#B
 <br>
 <br>
 <br>
-<details>
+<details align="center">
 <summary> aw my beloved friends 😼 </summary>
 <a href="https://github.com/aeszz"> @aeszz </a>
 <br>
@@ -103,6 +103,7 @@ Joe
 <a href="https://github.com/M3gitsune"> @M3gitsune </a>
 <br>
 <a href="https://github.com/DontDoEvil"> @DontDoEvil </a>
+</details>
 <br>
 <br>
 <br>
