@@ -81,10 +81,12 @@ addle
 <br>
 <a href="https://github.com/bludhavenn"> @bludhavenn </a>
 <br>
-<a href="https://github.com/lilsweeterlilbitter"> @lilsweeterlilbitter
-</a>
+<a href="https://github.com/lilsweeterlilbitter"> @lilsweeterlilbitter </a>
+<br>
+<a href="https://github.com/hunger4life"> @hunger4life </a>
+<br>
 <a href="https://github.com/ST4RRY-N1GHT"> @ST4RRY-N1GHT </a>
-br>
+<br>
 <a href="https://github.com/hamfoolish"> @hamfoolish </a>
 <br>
 <a href="https://github.com/orthowo"> @orthowo </a>
@@ -100,6 +102,7 @@ Mhey
 Rosa(ava/avm player)
 <br>
 Joe
+<br>
 <a href="https://github.com/M3gitsune"> @M3gitsune </a>
 <br>
 <a href="https://github.com/DontDoEvil"> @DontDoEvil </a>
