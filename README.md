@@ -13,7 +13,7 @@
 <table align="center">
 <tr>
 <td align="center" style="border: 2px solid #a9d6ff; padding: 5px;">
-message:(9:45) might start hiding and unfriending. read byi and list my friends(that I will never unfriend) 
+Happy New year ! Oh why the FUCK can't I move on ?!
 </td>
 </tr>
 </table>
